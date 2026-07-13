@@ -1,0 +1,53 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #f9d423, #ffb347);
+}
+
+.card {
+  background-color: white;
+  width: 400px;
+  padding: 40px;
+  border-radius: 15px;
+  margin: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.heading {
+  color: #a35200;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.para {
+  color: #334155;
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.coin-image {
+  width: 220px;
+  height: 220px;
+  margin-bottom: 25px;
+}
+
+.button {
+  background-color: #f9d423;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.count-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 35px;
+  font-weight: 500;
+}
